@@ -1,0 +1,54 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpcat/subscribtion-block",
+	"version": "0.1.0",
+	"title": "Subscribtion Block",
+	"category": "text",
+	"icon": "smiley",
+	"description": "Test block",
+	"example": {},
+	"supports": {
+		"html": false,
+		"align": true,
+		"color": {
+			"text": false,
+			"background": true
+		}
+	},
+	"textdomain": "subscribtion-block",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"attributes": {
+		"titleText": {
+			"type": "string",
+			"selector": "h3",
+			"default": "Take 10% off your first order",
+			"source": "text"
+		},
+		"btnText": {
+			"type": "string",
+			"selector": "button",
+			"default": "Subscribe",
+			"source": "text"
+		},
+		"justText": {
+			"type": "string",
+			"selector": "p", 
+			"default": "Become a subscriber to get 10% off your first purchase",
+			"source": "text"
+		},
+		"listId": {
+			"type": "string"
+		},
+		"doubleoptin": {
+			"type": "boolean"
+		},
+		"image": {
+			"type": "object",
+			"default" : { "id" : 0 }
+		}
+	}
+}

@@ -1,0 +1,81 @@
+.wp-block-wpcat-subscribtion-block {
+	border: 1px solid #1f2933;
+	padding: 40px 0;
+
+	.my-subscribtion-block-wrapper {
+		display: flex;
+	}
+
+	.my-subscribtion-block-image {
+		background-position: top center !important;
+		background-repeat: no-repeat !important;
+		background-size: cover !important;
+		width: 250px;
+		// background-image: url('http://gutplugin/wp-content/uploads/2025/08/5.png');
+		min-height: 250px;
+	}
+
+	.my-subscribtion-block-content {
+		margin: 0 auto;
+		max-width: 350px;
+		line-height: 1.5;
+		padding-left: 40px;
+		padding-right: 40px;
+		font-weight: 500;
+
+		h3 {
+			font-size: 40px;
+			margin: 0;
+			line-height: 1.1;
+			margin-bottom: 30px;
+		}
+
+		div {
+			border: 1px solid #1f2933;
+			display: flex;
+			margin-top: 40px;
+			margin-bottom: 0;
+			font-size: 14px;
+			justify-content: space-between;
+
+			span:first-child {
+				padding: 14px 20px;
+				width: 100%;
+				max-width: 50%;
+				border: 0;
+				outline: 0;
+			}
+
+			button {
+				background-color: #1f2933;
+				color: #fff;
+				padding: 13px 20px;
+				border: 0;
+				cursor: pointer;
+			}
+		}
+
+		form {
+			border: 1px solid #1f2933;
+			display: flex;
+			margin-top: 40px;
+			margin-bottom: 0;
+
+			input {
+				padding: 14px 20px;
+				width: 100%;
+				border: 0;
+				outline: 0;
+			}
+
+			button {
+				background-color: #1f2933;
+				color: #fff;
+				padding: 8px 20px;
+				border: 0;
+				cursor: pointer;
+				white-space: nowrap;
+			}
+		}
+	}
+}
